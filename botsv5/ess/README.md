@@ -6,12 +6,12 @@ This guide restores the BOTS v5 ESS scenario into 4 dedicated indexes on Splunk 
 
 ## Download
 
-The pre-indexed BOTS v5 ESS dataset is hosted in an Amazon S3 bucket.
+The pre-indexed BOTS v5 ESS dataset is hosted in Amazon S3 and served through Amazon CloudFront.
 
 | Dataset | Description | Format | Download |
 | --- | --- | --- | --- |
-| BOTS v5 ESS | Pre-indexed buckets, restored as `botsv5-ess-main`, `botsv5-ess-ar`, `botsv5-ess-notable`, `botsv5-ess-risk` | `.tgz` archive | [Download BOTS v5 ESS dataset](https://splunk-bots-datasets.s3.amazonaws.com/BOTSv5/botsv5-ess.tgz) |
-| BOTS v5 Q&A | Questions and answers for all BOTS v5 scenarios. The zip contains a separate `.xls` file for each scenario | `.zip` archive | [Download BOTS v5 Q&A](https://splunk-bots-datasets.s3.amazonaws.com/BOTSv5/BOTSv5qa.zip) |
+| BOTS v5 ESS | Pre-indexed buckets, restored as `botsv5-ess-main`, `botsv5-ess-ar`, `botsv5-ess-notable`, `botsv5-ess-risk` | `.tgz` archive | [Download BOTS v5 ESS dataset](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv5/botsv5-ess.tgz) |
+| BOTS v5 Q&A | Questions and answers for all BOTS v5 scenarios. The zip contains a separate `.xls` file for each scenario | `.zip` archive | [Download BOTS v5 Q&A](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv5/BOTSv5qa.zip) |
 
 Download the archive to your Splunk server before following the installation steps. The examples below expect it at `/tmp/botsv5-ess.tgz`. The archive is about 3.4 GB (about 5.8 GB extracted). Its SHA-256 checksum is `051569b944564b78bed3500fe82d65c77ce33fcabfb96b18399ebfb9cbcda224`.
 

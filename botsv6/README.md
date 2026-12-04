@@ -21,7 +21,7 @@ The Q&A for all BOTS v6 scenarios is distributed as a single zip file containing
 
 | Dataset | Description | Format | Download |
 | --- | --- | --- | --- |
-| BOTS v6 Q&A | Questions and answers for all BOTS v6 scenarios | `.zip` archive | [Download BOTS v6 Q&A](https://splunk-bots-datasets.s3.amazonaws.com/BOTSv6/BOTSv6qa.zip) |
+| BOTS v6 Q&A | Questions and answers for all BOTS v6 scenarios | `.zip` archive | [Download BOTS v6 Q&A](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv6/BOTSv6qa.zip) |
 
 ## Index naming
 

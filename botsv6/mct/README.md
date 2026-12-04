@@ -6,12 +6,12 @@ This guide restores the BOTS v6 MCT scenario into a dedicated index on Splunk En
 
 ## Download
 
-The pre-indexed BOTS v6 MCT dataset is hosted in an Amazon S3 bucket.
+The pre-indexed BOTS v6 MCT dataset is hosted in Amazon S3 and served through Amazon CloudFront.
 
 | Dataset | Description | Format | Download |
 | --- | --- | --- | --- |
-| BOTS v6 MCT | Pre-indexed buckets, restored as `botsv6-mct-main` | `.tgz` archive | [Download BOTS v6 MCT dataset](https://splunk-bots-datasets.s3.amazonaws.com/BOTSv6/botsv6-mct.tgz) |
-| BOTS v6 Q&A | Questions and answers for all BOTS v6 scenarios. The zip contains a separate `.xls` file for each scenario | `.zip` archive | [Download BOTS v6 Q&A](https://splunk-bots-datasets.s3.amazonaws.com/BOTSv6/BOTSv6qa.zip) |
+| BOTS v6 MCT | Pre-indexed buckets, restored as `botsv6-mct-main` | `.tgz` archive | [Download BOTS v6 MCT dataset](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv6/botsv6-mct.tgz) |
+| BOTS v6 Q&A | Questions and answers for all BOTS v6 scenarios. The zip contains a separate `.xls` file for each scenario | `.zip` archive | [Download BOTS v6 Q&A](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv6/BOTSv6qa.zip) |
 
 Download the archive to your Splunk server before following the installation steps. The examples below expect it at `/tmp/botsv6-mct.tgz`. The archive is about 3.1 GB (about 5.4 GB extracted). Its SHA-256 checksum is `343b492a72abf370dbcd969e63cc2531bc7116c4e39dc1a2d77cf2e0127cc1df`.
 

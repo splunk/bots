@@ -6,12 +6,12 @@ This guide restores the BOTS v7 SIM (Splunk Infrastructure Migration) scenario i
 
 ## Download
 
-The pre-indexed BOTS v7 SIM dataset is hosted in an Amazon S3 bucket.
+The pre-indexed BOTS v7 SIM dataset is hosted in Amazon S3 and served through Amazon CloudFront.
 
 | Dataset | Description | Format | Download |
 | --- | --- | --- | --- |
-| BOTS v7 SIM | Pre-indexed buckets, restored as `botsv7-sim-main`, `botsv7-sim-em_metrics` | `.tgz` archive | [Download BOTS v7 SIM dataset](https://splunk-bots-datasets.s3.amazonaws.com/BOTSv7/botsv7-sim.tgz) |
-| BOTS v7 Q&A | Questions and answers for all BOTS v7 scenarios. The zip contains a separate `.xls` file for each scenario | `.zip` archive | [Download BOTS v7 Q&A](https://splunk-bots-datasets.s3.amazonaws.com/BOTSv7/BOTSv7qa.zip) |
+| BOTS v7 SIM | Pre-indexed buckets, restored as `botsv7-sim-main`, `botsv7-sim-em_metrics` | `.tgz` archive | [Download BOTS v7 SIM dataset](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv7/botsv7-sim.tgz) |
+| BOTS v7 Q&A | Questions and answers for all BOTS v7 scenarios. The zip contains a separate `.xls` file for each scenario | `.zip` archive | [Download BOTS v7 Q&A](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv7/BOTSv7qa.zip) |
 
 Download the archive to your Splunk server before following the installation steps. The examples below expect it at `/tmp/botsv7-sim.tgz`. The archive is about 6.3 GB (about 13.9 GB extracted). Its SHA-256 checksum is `5fea4f79da6dcfc7cbc251cd1b2f8a9214e6a1e0874f3b6deae7c600430d6dee`.
 
