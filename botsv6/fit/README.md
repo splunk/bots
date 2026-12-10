@@ -6,12 +6,12 @@ This guide restores the BOTS v6 FIT scenario into 7 dedicated indexes on Splunk 
 
 ## Download
 
-The pre-indexed BOTS v6 FIT dataset is hosted in Amazon S3 and served through Amazon CloudFront.
+The pre-indexed BOTS v6 FIT dataset is not yet available for download.
 
 | Dataset | Description | Format | Download |
 | --- | --- | --- | --- |
-| BOTS v6 FIT | Pre-indexed buckets, restored as `botsv6-fit-main`, `botsv6-fit-audit`, `botsv6-fit-dtex`, `botsv6-fit-frothly_events`, `botsv6-fit-notable`, `botsv6-fit-risk`, `botsv6-fit-ueba` | `.tgz` archive | [Download BOTS v6 FIT dataset](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv6/botsv6-fit.tgz) |
-| BOTS v6 Q&A | Questions and answers for all BOTS v6 scenarios. The zip contains a separate `.xls` file for each scenario | `.zip` archive | [Download BOTS v6 Q&A](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv6/BOTSv6qa.zip) |
+| BOTS v6 FIT | Pre-indexed buckets, restored as `botsv6-fit-main`, `botsv6-fit-audit`, `botsv6-fit-dtex`, `botsv6-fit-frothly_events`, `botsv6-fit-notable`, `botsv6-fit-risk`, `botsv6-fit-ueba` | `.tgz` archive | Not yet available |
+| BOTS v6 Q&A | Questions and answers for all BOTS v6 scenarios. The zip contains a separate `.xls` file for each scenario | `.zip` archive | Not yet available |
 
 Download the archive to your Splunk server before following the installation steps. The examples below expect it at `/tmp/botsv6-fit.tgz`. The archive is about 2.1 GB (about 4.1 GB extracted). Its SHA-256 checksum is `328d524e240ba464b5c7e511c22e2ae756db2ab5a23f0d73a62b26f62eba29ae`.
 

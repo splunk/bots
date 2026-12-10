@@ -6,12 +6,12 @@ This guide restores the BOTS v5 GCP scenario into a dedicated index on Splunk En
 
 ## Download
 
-The pre-indexed BOTS v5 GCP dataset is hosted in Amazon S3 and served through Amazon CloudFront.
+The pre-indexed BOTS v5 GCP dataset is not yet available for download.
 
 | Dataset | Description | Format | Download |
 | --- | --- | --- | --- |
-| BOTS v5 GCP | Pre-indexed buckets, restored as `botsv5-gcp-main` | `.tgz` archive | [Download BOTS v5 GCP dataset](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv5/botsv5-gcp.tgz) |
-| BOTS v5 Q&A | Questions and answers for all BOTS v5 scenarios. The zip contains a separate `.xls` file for each scenario | `.zip` archive | [Download BOTS v5 Q&A](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv5/BOTSv5qa.zip) |
+| BOTS v5 GCP | Pre-indexed buckets, restored as `botsv5-gcp-main` | `.tgz` archive | Not yet available |
+| BOTS v5 Q&A | Questions and answers for all BOTS v5 scenarios. The zip contains a separate `.xls` file for each scenario | `.zip` archive | Not yet available |
 
 Download the archive to your Splunk server before following the installation steps. The examples below expect it at `/tmp/botsv5-gcp.tgz`. The archive is about 207 MB (about 353 MB extracted). Its SHA-256 checksum is `ce04cc6002185024085848380c66d3aaa14efc32d57afc8d0f4d4aadb7bc57fd`.
 

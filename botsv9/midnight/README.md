@@ -6,12 +6,12 @@ This guide restores the BOTS v9 Midnight Bliss scenario into a dedicated index o
 
 ## Download
 
-The pre-indexed BOTS v9 Midnight Bliss dataset is hosted in Amazon S3 and served through Amazon CloudFront.
+The pre-indexed BOTS v9 Midnight Bliss dataset is not yet available for download.
 
 | Dataset | Description | Format | Download |
 | --- | --- | --- | --- |
-| BOTS v9 Midnight Bliss | Pre-indexed buckets, restored as `botsv9-midnight-main` | `.tgz` archive | [Download BOTS v9 Midnight Bliss dataset](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv9/botsv9-midnight-bliss.tgz) |
-| BOTS v9 Q&A | Questions and answers for all BOTS v9 scenarios. The zip contains a separate `.xls` file for each scenario | `.zip` archive | [Download BOTS v9 Q&A](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv9/BOTSv9qa.zip) |
+| BOTS v9 Midnight Bliss | Pre-indexed buckets, restored as `botsv9-midnight-main` | `.tgz` archive | Not yet available |
+| BOTS v9 Q&A | Questions and answers for all BOTS v9 scenarios. The zip contains a separate `.xls` file for each scenario | `.zip` archive | Not yet available |
 
 Download the archive to your Splunk server before following the installation steps. The examples below expect it at `/tmp/botsv9-midnight-bliss.tgz`. The archive is about 1.2 GB (about 1.9 GB extracted). Its SHA-256 checksum is `ef3e6bdeac5be27013e0ad445f22ad96d2f5eb5b590d79c14a33786492dfe4d5`.
 

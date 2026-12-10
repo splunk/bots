@@ -10,8 +10,8 @@ Use the BOTS v6 APT archive for the data, and the BOTS v7 Q&A zip for the v7 que
 
 | Dataset | Description | Format | Download |
 | --- | --- | --- | --- |
-| BOTS v6 APT | Pre-indexed buckets, the dataset used by the v7 APT scenario. See the [v6 APT guide](../../botsv6/apt/README.md) | `.tgz` archive | [Download BOTS v6 APT dataset](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv6/botsv6-apt.tgz) |
-| BOTS v7 Q&A | Questions and answers for all BOTS v7 scenarios, including the new APT questions. The zip contains a separate `.xls` file for each scenario | `.zip` archive | [Download BOTS v7 Q&A](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv7/BOTSv7qa.zip) |
+| BOTS v6 APT | Pre-indexed buckets, the dataset used by the v7 APT scenario. See the [v6 APT guide](../../botsv6/apt/README.md) | `.tgz` archive | Not yet available |
+| BOTS v7 Q&A | Questions and answers for all BOTS v7 scenarios, including the new APT questions. The zip contains a separate `.xls` file for each scenario | `.zip` archive | Not yet available |
 
 ## Restoring the dataset
 

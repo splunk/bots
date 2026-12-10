@@ -6,7 +6,7 @@ BOTS v6 consists of **four separate scenario datasets**. Each scenario is distri
 
 ## Scenarios
 
-Each scenario has its own README with download links, index definitions, and restore steps. Scenarios are independent: restore any one, or all four.
+Each scenario has its own README with download information, index definitions, and restore steps. Scenarios are independent: restore any one, or all four.
 
 | Scenario | Title | Index prefix | Restore guide |
 | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ The Q&A for all BOTS v6 scenarios is distributed as a single zip file containing
 
 | Dataset | Description | Format | Download |
 | --- | --- | --- | --- |
-| BOTS v6 Q&A | Questions and answers for all BOTS v6 scenarios | `.zip` archive | [Download BOTS v6 Q&A](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv6/BOTSv6qa.zip) |
+| BOTS v6 Q&A | Questions and answers for all BOTS v6 scenarios | `.zip` archive | Not yet available |
 
 ## Index naming
 

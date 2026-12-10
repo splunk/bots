@@ -6,7 +6,7 @@ BOTS brings together security telemetry from multiple technologies and environme
 
 > ### 🔒 Coming soon: dataset downloads
 >
-> The BOTS datasets are not yet available for download. We are preparing an official release so these datasets arrive with the context, guidance, and support they deserve. Until then, downloads remain locked and the links on the version pages will not resolve. Please check back soon, and happy hunting!
+> The BOTS datasets are not yet available for download. We are preparing an official release so these datasets arrive with the context, guidance, and support they deserve. Until then, download links are not published on the version pages. Please check back soon, and happy hunting!
 
 ## About this repository
 
@@ -20,15 +20,15 @@ Each BOTS version has its own page with download information, installation instr
 
 | Version | Documentation | Dataset download |
 | --- | --- | --- |
-| BOTS v1 | [Version 1](botsv1/README.md) | See version page |
-| BOTS v2 | [Version 2](botsv2/README.md) | See version page |
-| BOTS v3 | [Version 3](botsv3/README.md) | See version page |
-| BOTS v4 | [Version 4](botsv4/README.md) | See version page |
-| BOTS v5 | [Version 5](botsv5/README.md) | See version page |
-| BOTS v6 | [Version 6](botsv6/README.md) | See version page |
-| BOTS v7 | [Version 7](botsv7/README.md) | See version page |
-| BOTS v8 | [Version 8](botsv8/README.md) | See version page |
-| BOTS v9 | [Version 9](botsv9/README.md) | See version page |
+| BOTS v1 | [Version 1](botsv1/README.md) | Coming soon |
+| BOTS v2 | [Version 2](botsv2/README.md) | Coming soon |
+| BOTS v3 | [Version 3](botsv3/README.md) | Coming soon |
+| BOTS v4 | [Version 4](botsv4/README.md) | Coming soon |
+| BOTS v5 | [Version 5](botsv5/README.md) | Coming soon |
+| BOTS v6 | [Version 6](botsv6/README.md) | Coming soon |
+| BOTS v7 | [Version 7](botsv7/README.md) | Coming soon |
+| BOTS v8 | [Version 8](botsv8/README.md) | Coming soon |
+| BOTS v9 | [Version 9](botsv9/README.md) | Coming soon |
 
 Additional versions can be added as their datasets are prepared for release. A link in this table does not imply that the corresponding dataset has already been published; check its version page for availability.
 

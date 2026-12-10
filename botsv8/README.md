@@ -18,12 +18,12 @@ The Q&A zip contains a separate `.xls` file for each scenario.
 
 ## Download
 
-The pre-indexed BOTS v8 dataset is hosted in Amazon S3 and served through Amazon CloudFront.
+The pre-indexed BOTS v8 dataset is not yet available for download.
 
 | Dataset | Description | Format | Download |
 | --- | --- | --- | --- |
-| BOTS v8 | Pre-indexed buckets shared by the APT, ESS, and WAA scenarios, restored as `botsv8-main`, `botsv8-battleship`, `botsv8-mc_aux_incidents`, `botsv8-notable`, `botsv8-risk` | `.tgz` archive | [Download BOTS v8 dataset](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv8/botsv8.tgz) |
-| BOTS v8 Q&A | Questions and answers for all BOTS v8 scenarios. The zip contains a separate `.xls` file for each scenario | `.zip` archive | [Download BOTS v8 Q&A](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv8/BOTSv8qa.zip) |
+| BOTS v8 | Pre-indexed buckets shared by the APT, ESS, and WAA scenarios, restored as `botsv8-main`, `botsv8-battleship`, `botsv8-mc_aux_incidents`, `botsv8-notable`, `botsv8-risk` | `.tgz` archive | Not yet available |
+| BOTS v8 Q&A | Questions and answers for all BOTS v8 scenarios. The zip contains a separate `.xls` file for each scenario | `.zip` archive | Not yet available |
 
 Download the archive to your Splunk server before following the installation steps. The examples below expect it at `/tmp/botsv8.tgz`. The archive is about 2.4 GB (about 3.8 GB extracted). Its SHA-256 checksum is `996508571793349744026154c957a1543091333798bff9bb1a0ea952ff56a1bf`.
 

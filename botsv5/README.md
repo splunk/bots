@@ -6,7 +6,7 @@ BOTS v5 consists of **six separate scenario datasets**. Each scenario is distrib
 
 ## Scenarios
 
-Each scenario has its own README with download links, index definitions, and restore steps. Scenarios are independent: restore any one, or all six.
+Each scenario has its own README with download information, index definitions, and restore steps. Scenarios are independent: restore any one, or all six.
 
 | Scenario | Title | Index prefix | Restore guide |
 | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ The Q&A for all BOTS v5 scenarios is distributed as a single zip file containing
 
 | Dataset | Description | Format | Download |
 | --- | --- | --- | --- |
-| BOTS v5 Q&A | Questions and answers for all BOTS v5 scenarios | `.zip` archive | [Download BOTS v5 Q&A](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv5/BOTSv5qa.zip) |
+| BOTS v5 Q&A | Questions and answers for all BOTS v5 scenarios | `.zip` archive | Not yet available |
 
 ## Index naming
 

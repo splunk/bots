@@ -37,8 +37,8 @@ Download the pre-indexed dataset and Q&A from the table below.
 
 | Dataset | Description | Format | Download |
 | --- | --- | --- | --- |
-| BOTS v1 | Full BOTS v1 dataset (6.5GB compressed, SHA-256 `0d6770d9d832c6ea9ae1d46974491b8487bb7303665e5f10154e17bc3c762c7b`) | Pre-indexed Splunk `.tgz` | [Download BOTS v1 dataset](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv1/botsv1.tgz) |
-| BOTS v1 Q&A | Questions and answers for the BOTS v1 exercise | `.zip` archive | [Download BOTS v1 Q&A](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv1/BOTSv1qa.zip) |
+| BOTS v1 | Full BOTS v1 dataset (6.5GB compressed, SHA-256 `0d6770d9d832c6ea9ae1d46974491b8487bb7303665e5f10154e17bc3c762c7b`) | Pre-indexed Splunk `.tgz` | Not yet available |
+| BOTS v1 Q&A | Questions and answers for the BOTS v1 exercise | `.zip` archive | Not yet available |
 
 
 ## Restoring the dataset into a dedicated index

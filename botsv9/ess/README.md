@@ -6,12 +6,12 @@ This guide restores the BOTS v9 ESS/SAA (Enterprise Security and Attack Analyzer
 
 ## Download
 
-The pre-indexed BOTS v9 ESS/SAA dataset is hosted in Amazon S3 and served through Amazon CloudFront.
+The pre-indexed BOTS v9 ESS/SAA dataset is not yet available for download.
 
 | Dataset | Description | Format | Download |
 | --- | --- | --- | --- |
-| BOTS v9 ESS/SAA | Pre-indexed buckets, restored as `botsv9-ess-main`, `botsv9-ess-notable`, `botsv9-ess-risk` | `.tgz` archive | [Download BOTS v9 ESS/SAA dataset](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv9/botsv9-ess.tgz) |
-| BOTS v9 Q&A | Questions and answers for all BOTS v9 scenarios. The zip contains a separate `.xls` file for each scenario | `.zip` archive | [Download BOTS v9 Q&A](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv9/BOTSv9qa.zip) |
+| BOTS v9 ESS/SAA | Pre-indexed buckets, restored as `botsv9-ess-main`, `botsv9-ess-notable`, `botsv9-ess-risk` | `.tgz` archive | Not yet available |
+| BOTS v9 Q&A | Questions and answers for all BOTS v9 scenarios. The zip contains a separate `.xls` file for each scenario | `.zip` archive | Not yet available |
 
 Download the archive to your Splunk server before following the installation steps. The examples below expect it at `/tmp/botsv9-ess.tgz`. The archive is about 181 MB (about 319 MB extracted). Its SHA-256 checksum is `229df3895b302dbaed6076435808bca1b64a593bf794482add5deef24a4b2c9d`.
 

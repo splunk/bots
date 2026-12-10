@@ -6,12 +6,12 @@ This guide restores historical BOTS v4 bucket files from Splunk Enterprise 7.3.1
 
 ## Download
 
-The pre-indexed BOTS v4 dataset is hosted in Amazon S3 and served through Amazon CloudFront.
+The pre-indexed BOTS v4 dataset is not yet available for download.
 
 | Dataset | Description | Format | Download |
 | --- | --- | --- | --- |
-| BOTS v4 | Original `main`, `notable`, and `risk` index buckets, restored as `botsv4-main`, `botsv4-notable`, and `botsv4-risk` | `.tgz` archive | [Download BOTS v4 dataset](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv4/botsv4.tgz) |
-| BOTS v4 Q&A | Questions and answers for the BOTS v4 exercise | `.zip` archive | [Download BOTS v4 Q&A](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv4/BOTSv4qa.zip) |
+| BOTS v4 | Original `main`, `notable`, and `risk` index buckets, restored as `botsv4-main`, `botsv4-notable`, and `botsv4-risk` | `.tgz` archive | Not yet available |
+| BOTS v4 Q&A | Questions and answers for the BOTS v4 exercise | `.zip` archive | Not yet available |
 
 Download the archive to your Splunk server before following the installation steps. The examples below expect it at `/tmp/botsv4.tgz`. The archive is about 968 MB (about 1.7 GB extracted). Its SHA-256 checksum is `304ad8418d88d39386df363d2abd3437b24771b89487cffc43aecf48f02ceef6`.
 

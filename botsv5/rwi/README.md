@@ -6,12 +6,12 @@ This guide restores the BOTS v5 RWI scenario into a dedicated index on Splunk En
 
 ## Download
 
-The pre-indexed BOTS v5 RWI dataset is hosted in Amazon S3 and served through Amazon CloudFront.
+The pre-indexed BOTS v5 RWI dataset is not yet available for download.
 
 | Dataset | Description | Format | Download |
 | --- | --- | --- | --- |
-| BOTS v5 RWI | Pre-indexed buckets, restored as `botsv5-rwi-main` | `.tgz` archive | [Download BOTS v5 RWI dataset](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv5/botsv5-rwi.tgz) |
-| BOTS v5 Q&A | Questions and answers for all BOTS v5 scenarios. The zip contains a separate `.xls` file for each scenario | `.zip` archive | [Download BOTS v5 Q&A](https://d1t2hq3mi3uq2q.cloudfront.net/BOTSv5/BOTSv5qa.zip) |
+| BOTS v5 RWI | Pre-indexed buckets, restored as `botsv5-rwi-main` | `.tgz` archive | Not yet available |
+| BOTS v5 Q&A | Questions and answers for all BOTS v5 scenarios. The zip contains a separate `.xls` file for each scenario | `.zip` archive | Not yet available |
 
 Download the archive to your Splunk server before following the installation steps. The examples below expect it at `/tmp/botsv5-rwi.tgz`. The archive is about 1.7 GB (about 2.9 GB extracted). Its SHA-256 checksum is `bc27c1a3093994757e34a982be686e2c4cd73a1266e3a842c09d24311d97cd11`.
 
